@@ -1,0 +1,3 @@
+Папка подготовлена для загрузки в GitHub.
+Загрузите README.md и папку images целиком в Hardware_Architecture/Dz 2 - Variant 15/.
+GitHub отобразит README и все изображения по относительным ссылкам.
