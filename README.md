@@ -2,7 +2,7 @@
 
 ## Исходное задание
 
-![Вариант 15](images/0.png)
+![Вариант 15](https://github.com/pynzarvl-eng/Architecture_/blob/main/0.png)
 
 ## Задание 1. Построить таблицу истинности
 
